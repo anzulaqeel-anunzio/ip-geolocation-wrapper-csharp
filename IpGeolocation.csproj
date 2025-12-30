@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>Anunzio.IpGeolocation</RootNamespace>
+    <Authors>Anzul Aqeel</Authors>
+    <Company>Anunzio International</Company>
+    <Description>A simple wrapper for ip-api.com</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
